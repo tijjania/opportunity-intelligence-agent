@@ -1,0 +1,46 @@
+
+[approval requested] tool=save_report approval_id=call_5ebuswjx
+  args preview: {'summary': 'Example Builders Grant — Applications open. Submit by December 18, 2026.\nPrize pool: $1,150 USD paid in tokens. First place $500, second $300.\nEligibility: open to developers aged 18 or older; teams of 2-5 members.\nRequirements: public source repository, README with setup instruction
+  -> approved (--approve yes)
+
+[approval requested] tool=save_report approval_id=call_780cthme
+  args preview: {'summary': 'Example Builders Grant — Applications open. Submit by December 18, 2026.\nPrize pool: $1,150 USD paid in tokens. First place $500, second $300.\nEligibility: open to developers aged 18 or older; teams of 2-5 members.\nRequirements: public source repository, README with setup instruction
+  -> approved (--approve yes)
+{
+  "title": "Pasted opportunity description",
+  "organization": "Unknown",
+  "deadline": "December 18, 2026",
+  "rewards": [
+    "$1,150",
+    "$300",
+    "$500"
+  ],
+  "eligibility": [
+    "Eligibility: open to developers aged 18 or older",
+    "teams of 2-5 members"
+  ],
+  "requirements": [
+    "Example Builders Grant \u2014 Applications open",
+    "Submit by December 18, 2026",
+    "Requirements: public source repository, README with setup instructions,",
+    "a 1-5 minute demo video, and a building-blocks report"
+  ],
+  "verified_facts": [
+    "Deadline stated in source: Submit by December 18, 2026"
+  ],
+  "unverified_claims": [
+    "Reward claim (source-stated, not independently verified): Example Builders Grant \u2014 Applications open",
+    "Reward claim (source-stated, not independently verified): Prize pool: $1,150 USD paid in tokens",
+    "Input was pasted text; no source URL to verify against."
+  ],
+  "risk_flags": [],
+  "missing_information": [],
+  "assessment": "openminion: General act work ended without the required typed finalization_status contract.",
+  "confidence": "medium",
+  "telegram_draft": ""
+}
+
+Mode: openminion-model-backed
+Outputs in: output/sample/
+Telegram draft is NOT posted. Human approval required before publishing.
+exit=0

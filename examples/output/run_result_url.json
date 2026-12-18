@@ -1,0 +1,140 @@
+{
+  "mode": "openminion-model-backed",
+  "sdk_version": "0.1.27",
+  "session_id": "opp-intel-final-url2",
+  "run_id": "c41488136fba4cf092270b71097d5526",
+  "typed_output": false,
+  "analysis": {
+    "title": "Hackathon #5 - Cortensor Docs",
+    "organization": "docs-v2.cortensor.network",
+    "deadline": null,
+    "rewards": [
+      "$1,150",
+      "$100",
+      "$150",
+      "$200",
+      "$25",
+      "$250",
+      "$300",
+      "$50"
+    ],
+    "eligibility": [
+      "Agent Apps Agent Apps",
+      "Related Pages",
+      "Build a small, working agent with the OpenMinion 0",
+      "Across the submissions, we want to exercise agent execution, models, tools, permissions, sessions, memory, skills, tasks, delegation, and diagnostics",
+      "Cortensor Portal is an encouraged hosted-model path for participants who have access",
+      "Submit an agent or agent-powered application that:"
+    ],
+    "requirements": [
+      "Submit an agent or agent-powered application that:",
+      "A polished frontend, multi-agent system, or production deployment is not required",
+      "Fork, clone, and star the official repository",
+      "Link your public project and submission materials in a pull request to the dedicated Hackathon #5 repository",
+      "The repository URL will be added before kickoff",
+      "A public source repository and README with setup and run instructions"
+    ],
+    "verified_facts": [
+      "Source fetched live: HTTP 200 from https://docs-v2.cortensor.network/ecosystem/hackathon-5/ at 2026-12-18T00:24:09.701401+00:00."
+    ],
+    "unverified_claims": [
+      "Reward claim (source-stated, not independently verified): Prizes are stated in USD value and paid in $COR equivalent",
+      "Reward claim (source-stated, not independently verified): Award Total prize Liquid $COR upfront $COR in a one-month staking lock",
+      "Reward claim (source-stated, not independently verified): Total proposed prize pool: $1,150",
+      "Reward claim (source-stated, not independently verified): For each awarded prize, 50% will be distributed upfront as liquid $COR"
+    ],
+    "risk_flags": [],
+    "missing_information": [
+      "Dates appear (2026-10-07) but none is clearly labelled a deadline."
+    ],
+    "assessment": "openminion: I hit an internal decision error before I could continue safely on this turn.",
+    "confidence": "medium",
+    "telegram_draft": "Hackathon #5 - Cortensor Docs\n- URL: https://docs-v2.cortensor.network/ecosystem/hackathon-5/\n- Deadline: N/A\n- Rewards: $1,150, $100, $150, $200, $25, $250, $300, $50\n- Eligibility: Agent Apps Agent Apps, Related Pages, Build a small, working agent with the OpenMinion 0, Across the submissions, we want to exercise agent execution, models, tools, permissions, sessions, memory, skills, tasks, delegation, and diagnostics, Cortensor Portal is an encouraged hosted-model path for participants who have access, Submit an agent or agent-powered application that: A polished frontend, multi-agent system, or production deployment is not required, Fork, clone, and star the official repository, Link your public project and submission materials in a pull request to the dedicated Hackathon #5 repository, The repository URL will be added before kickoff, A public source repository and README with setup and run instructions\n- Requirements: Submit an agent or agent-powered application that:\nA polished frontend, multi-agent system, or production deployment is not required, Fork, clone, and star the official repository, Link your public project and submission materials in a pull request to the dedicated Hackathon #5 repository, The repository URL will be added before kickoff, A public source repository and README with setup and run instructions\n- Missing information: Dates appear (2026-10-07) but none is clearly labelled a deadline.\n- Risk flags: No known scam patterns matched.\n- Confidence: medium"
+  },
+  "evidence": {
+    "title": "Hackathon #5 - Cortensor Docs",
+    "organization": "docs-v2.cortensor.network",
+    "source_url": "https://docs-v2.cortensor.network/ecosystem/hackathon-5/",
+    "deadline": null,
+    "rewards": [
+      "$1,150",
+      "$100",
+      "$150",
+      "$200",
+      "$25",
+      "$250",
+      "$300",
+      "$50"
+    ],
+    "eligibility": [
+      "Agent Apps Agent Apps",
+      "Related Pages",
+      "Build a small, working agent with the OpenMinion 0",
+      "Across the submissions, we want to exercise agent execution, models, tools, permissions, sessions, memory, skills, tasks, delegation, and diagnostics",
+      "Cortensor Portal is an encouraged hosted-model path for participants who have access",
+      "Submit an agent or agent-powered application that:"
+    ],
+    "requirements": [
+      "Submit an agent or agent-powered application that:",
+      "A polished frontend, multi-agent system, or production deployment is not required",
+      "Fork, clone, and star the official repository",
+      "Link your public project and submission materials in a pull request to the dedicated Hackathon #5 repository",
+      "The repository URL will be added before kickoff",
+      "A public source repository and README with setup and run instructions"
+    ],
+    "conditions": [],
+    "verified_facts": [
+      "Source fetched live: HTTP 200 from https://docs-v2.cortensor.network/ecosystem/hackathon-5/ at 2026-12-18T00:24:09.701401+00:00."
+    ],
+    "unverified_claims": [
+      "Reward claim (source-stated, not independently verified): Prizes are stated in USD value and paid in $COR equivalent",
+      "Reward claim (source-stated, not independently verified): Award Total prize Liquid $COR upfront $COR in a one-month staking lock",
+      "Reward claim (source-stated, not independently verified): Total proposed prize pool: $1,150",
+      "Reward claim (source-stated, not independently verified): For each awarded prize, 50% will be distributed upfront as liquid $COR"
+    ],
+    "risk_flags": [],
+    "missing_information": [
+      "Dates appear (2026-10-07) but none is clearly labelled a deadline."
+    ],
+    "checks": [
+      {
+        "name": "HTTPS source",
+        "status": "pass",
+        "evidence": "https://docs-v2.cortensor.network/ecosystem/hackathon-5/"
+      },
+      {
+        "name": "Recognizable host",
+        "status": "unknown",
+        "evidence": "Host is docs-v2.cortensor.network; cross-check it against the organizer's official channels."
+      },
+      {
+        "name": "Deadline stated",
+        "status": "warn",
+        "evidence": "No labelled deadline found."
+      },
+      {
+        "name": "Reward amount stated",
+        "status": "pass",
+        "evidence": "$1,150, $100, $150, $200, $25, $250, $300, $50"
+      },
+      {
+        "name": "Eligibility stated",
+        "status": "pass",
+        "evidence": "Agent Apps Agent Apps"
+      },
+      {
+        "name": "Scam-pattern scan",
+        "status": "pass",
+        "evidence": "No known scam patterns matched."
+      },
+      {
+        "name": "Independent corroboration",
+        "status": "unknown",
+        "evidence": "Not performed automatically; verify on organizer's official site/socials."
+      }
+    ],
+    "assessment": "Deterministic evidence scan only \u2014 not a legitimacy verdict. 1 verified fact(s), 4 unverified claim(s), 0 risk flag(s), 1 missing item(s). Confirm organizer identity, official channels and payout terms independently before applying or sending funds.",
+    "confidence": "medium"
+  },
+  "raw_text": "openminion: I hit an internal decision error before I could continue safely on this turn."
+}

@@ -1,0 +1,67 @@
+
+[approval requested] tool=save_report approval_id=call_pom3pc6b
+  args preview: {'summary': 'Hackathon #5 - Cortensor Docs\n- URL: https://docs-v2.cortensor.network/ecosystem/hackathon-5/\n- Deadline: N/A\n- Rewards: $1,150, $100, $150, $200, $25, $250, $300, $50\n- Eligibility: Agent Apps Agent Apps, Related Pages, Build a small, working agent with the OpenMinion 0, Across the
+  -> approved (--approve yes)
+
+[approval requested] tool=save_report approval_id=call_rrxvgf5v
+  args preview: {'telegram_draft': 'Hackathon #5 - Cortensor Docs\n- URL: https://docs-v2.cortensor.network/ecosystem/hackathon-5/\n- Deadline: N/A\n- Rewards: $1,150, $100, $150, $200, $25, $250, $300, $50\n- Eligibility: Agent Apps Agent Apps, Related Pages, Build a small, working agent with the OpenMinion 0, Acr
+  -> approved (--approve yes)
+{
+  "title": "Hackathon #5 - Cortensor Docs",
+  "organization": "docs-v2.cortensor.network",
+  "deadline": null,
+  "rewards": [
+    "$1,150",
+    "$100",
+    "$150",
+    "$200",
+    "$25",
+    "$250",
+    "$300",
+    "$50"
+  ],
+  "eligibility": [
+    "Agent Apps Agent Apps",
+    "Related Pages",
+    "Build a small, working agent with the OpenMinion 0",
+    "Across the submissions, we want to exercise agent execution, models, tools, permissions, sessions, memory, skills, tasks, delegation, and diagnostics",
+    "Cortensor Portal is an encouraged hosted-model path for participants who have access",
+    "Submit an agent or agent-powered application that:"
+  ],
+  "requirements": [
+    "Submit an agent or agent-powered application that:",
+    "A polished frontend, multi-agent system, or production deployment is not required",
+    "Fork, clone, and star the official repository",
+    "Link your public project and submission materials in a pull request to the dedicated Hackathon #5 repository",
+    "The repository URL will be added before kickoff",
+    "A public source repository and README with setup and run instructions"
+  ],
+  "verified_facts": [
+    "Source fetched live: HTTP 200 from https://docs-v2.cortensor.network/ecosystem/hackathon-5/ at 2026-12-18T00:24:09.701401+00:00."
+  ],
+  "unverified_claims": [
+    "Reward claim (source-stated, not independently verified): Prizes are stated in USD value and paid in $COR equivalent",
+    "Reward claim (source-stated, not independently verified): Award Total prize Liquid $COR upfront $COR in a one-month staking lock",
+    "Reward claim (source-stated, not independently verified): Total proposed prize pool: $1,150",
+    "Reward claim (source-stated, not independently verified): For each awarded prize, 50% will be distributed upfront as liquid $COR"
+  ],
+  "risk_flags": [],
+  "missing_information": [
+    "Dates appear (2026-10-07) but none is clearly labelled a deadline."
+  ],
+  "assessment": "openminion: I hit an internal decision error before I could continue safely on this turn.",
+  "confidence": "medium",
+  "telegram_draft": "Hackathon #5 - Cortensor Docs\n- URL: https://docs-v2.cortensor.network/ecosystem/hackathon-5/\n- Deadline: N/A\n- Rewards: $1,150, $100, $150, $200, $25, $250, $300, $50\n- Eligibility: Agent Apps Agent Apps, Related Pages, Build a small, working agent with the OpenMinion 0, Across the submissions, we want to exercise agent execution, models, tools, permissions, sessions, memory, skills, tasks, delegation, and diagnostics, Cortensor Portal is an encouraged hosted-model path for participants who have access, Submit an agent or agent-powered application that: A polished frontend, multi-agent system, or production deployment is not required, Fork, clone, and star the official repository, Link your public project and submission materials in a pull request to the dedicated Hackathon #5 repository, The repository URL will be added before kickoff, A public source repository and README with setup and run instructions\n- Requirements: Submit an agent or agent-powered application that:\nA polished frontend, multi-agent system, or production deployment is not required, Fork, clone, and star the official repository, Link your public project and submission materials in a pull request to the dedicated Hackathon #5 repository, The repository URL will be added before kickoff, A public source repository and README with setup and run instructions\n- Missing information: Dates appear (2026-10-07) but none is clearly labelled a deadline.\n- Risk flags: No known scam patterns matched.\n- Confidence: medium"
+}
+
+Mode: openminion-model-backed
+Outputs in: output/url/
+Telegram draft is NOT posted. Human approval required before publishing.
+
+real	14m12.734s
+user	0m10.332s
+sys	0m1.767s
+exit=0
+report.json
+run_result.json
+telegram_draft.txt

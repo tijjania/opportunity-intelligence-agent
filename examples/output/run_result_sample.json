@@ -1,0 +1,107 @@
+{
+  "mode": "openminion-model-backed",
+  "sdk_version": "0.1.27",
+  "session_id": "opp-intel-final3",
+  "run_id": "fdc69bfe8d2a424f86c70aa1f58bcf3c",
+  "typed_output": false,
+  "analysis": {
+    "title": "Pasted opportunity description",
+    "organization": "Unknown",
+    "deadline": "December 18, 2026",
+    "rewards": [
+      "$1,150",
+      "$300",
+      "$500"
+    ],
+    "eligibility": [
+      "Eligibility: open to developers aged 18 or older",
+      "teams of 2-5 members"
+    ],
+    "requirements": [
+      "Example Builders Grant \u2014 Applications open",
+      "Submit by December 18, 2026",
+      "Requirements: public source repository, README with setup instructions,",
+      "a 1-5 minute demo video, and a building-blocks report"
+    ],
+    "verified_facts": [
+      "Deadline stated in source: Submit by December 18, 2026"
+    ],
+    "unverified_claims": [
+      "Reward claim (source-stated, not independently verified): Example Builders Grant \u2014 Applications open",
+      "Reward claim (source-stated, not independently verified): Prize pool: $1,150 USD paid in tokens",
+      "Input was pasted text; no source URL to verify against."
+    ],
+    "risk_flags": [],
+    "missing_information": [],
+    "assessment": "openminion: General act work ended without the required typed finalization_status contract.",
+    "confidence": "medium",
+    "telegram_draft": ""
+  },
+  "evidence": {
+    "title": "Pasted opportunity description",
+    "organization": "Unknown",
+    "source_url": null,
+    "deadline": "December 18, 2026",
+    "rewards": [
+      "$1,150",
+      "$300",
+      "$500"
+    ],
+    "eligibility": [
+      "Eligibility: open to developers aged 18 or older",
+      "teams of 2-5 members"
+    ],
+    "requirements": [
+      "Example Builders Grant \u2014 Applications open",
+      "Submit by December 18, 2026",
+      "Requirements: public source repository, README with setup instructions,",
+      "a 1-5 minute demo video, and a building-blocks report"
+    ],
+    "conditions": [],
+    "verified_facts": [
+      "Deadline stated in source: Submit by December 18, 2026"
+    ],
+    "unverified_claims": [
+      "Reward claim (source-stated, not independently verified): Example Builders Grant \u2014 Applications open",
+      "Reward claim (source-stated, not independently verified): Prize pool: $1,150 USD paid in tokens",
+      "Input was pasted text; no source URL to verify against."
+    ],
+    "risk_flags": [],
+    "missing_information": [],
+    "checks": [
+      {
+        "name": "Source URL",
+        "status": "fail",
+        "evidence": "Pasted text only; nothing to verify."
+      },
+      {
+        "name": "Deadline stated",
+        "status": "pass",
+        "evidence": "December 18, 2026"
+      },
+      {
+        "name": "Reward amount stated",
+        "status": "pass",
+        "evidence": "$1,150, $300, $500"
+      },
+      {
+        "name": "Eligibility stated",
+        "status": "pass",
+        "evidence": "Eligibility: open to developers aged 18 or older"
+      },
+      {
+        "name": "Scam-pattern scan",
+        "status": "pass",
+        "evidence": "No known scam patterns matched."
+      },
+      {
+        "name": "Independent corroboration",
+        "status": "unknown",
+        "evidence": "Not performed automatically; verify on organizer's official site/socials."
+      }
+    ],
+    "assessment": "Deterministic evidence scan only \u2014 not a legitimacy verdict. 1 verified fact(s), 3 unverified claim(s), 0 risk flag(s), 0 missing item(s). Confirm organizer identity, official channels and payout terms independently before applying or sending funds.",
+    "confidence": "medium"
+  },
+  "raw_text": "openminion: General act work ended without the required typed finalization_status contract."
+}

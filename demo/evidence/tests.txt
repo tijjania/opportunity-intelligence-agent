@@ -1,0 +1,35 @@
+compileall: OK
+test_deadline_and_rewards (test_core.TestExtraction.test_deadline_and_rewards) ... ok
+test_empty_text_rejected (test_core.TestExtraction.test_empty_text_rejected) ... ok
+test_invalid_url_rejected (test_core.TestExtraction.test_invalid_url_rejected) ... ok
+test_missing_info_flagged (test_core.TestExtraction.test_missing_info_flagged) ... ok
+test_offline_mode_labelled_not_model (test_core.TestExtraction.test_offline_mode_labelled_not_model) ... ok
+test_report_distinguishes_claims (test_core.TestExtraction.test_report_distinguishes_claims) ... ok
+test_scam_flags (test_core.TestExtraction.test_scam_flags) ... ok
+test_ssrf_loopback_refused (test_core.TestExtraction.test_ssrf_loopback_refused) ... ok
+test_telegram_is_draft (test_core.TestExtraction.test_telegram_is_draft) ... ok
+test_real_model_run (test_core.TestSdkIntegration.test_real_model_run) ... skipped 'set OPP_INTEL_LIVE_MODEL=1 with a configured provider for the real model test'
+test_sdk_imports (test_core.TestSdkIntegration.test_sdk_imports) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 7.939s
+
+OK (skipped=1)
+unittest exit=0
+
+$ opp-intel --url notaurl --offline
+ERROR: Invalid URL (need http/https with host): 'notaurl'
+invalid-url exit=2
+
+$ opp-intel --url http://127.0.0.1:11434/ --offline
+ERROR: Refusing non-public address 127.0.0.1 for host 127.0.0.1
+ssrf exit=2
+
+$ OPP_INTEL_LIVE_MODEL=1 python -m unittest ...test_real_model_run -v
+test_real_model_run (tests.test_core.TestSdkIntegration.test_real_model_run) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 186.472s
+
+OK
+exit=0

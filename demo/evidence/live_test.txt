@@ -1,0 +1,7 @@
+test_real_model_run (tests.test_core.TestSdkIntegration.test_real_model_run) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 186.472s
+
+OK
+exit=0

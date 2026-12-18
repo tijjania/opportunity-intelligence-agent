@@ -1,0 +1,25 @@
+title: Hackathon #5 - Cortensor Docs
+organization: docs-v2.cortensor.network
+deadline: None
+rewards: ['$1,150', '$100', '$150', '$200', '$25', '$250', '$300', '$50']
+confidence: medium
+
+verified_facts:
+  - Source fetched live: HTTP 200 from https://docs-v2.cortensor.network/ecosystem/hackathon-5/ at 2026-12-18T00:24:09.701401+00:00.
+
+unverified_claims:
+  - Reward claim (source-stated, not independently verified): Prizes are stated in USD value and paid in $COR equivalent
+  - Reward claim (source-stated, not independently verified): Award Total prize Liquid $COR upfront $COR in a one-month staking lock
+  - Reward claim (source-stated, not independently verified): Total proposed prize pool: $1,150
+
+risk_flags:
+  - (none)
+
+missing_information:
+  - Dates appear (2026-10-07) but none is clearly labelled a deadline.
+
+telegram_draft: Hackathon #5 - Cortensor Docs
+- URL: https://docs-v2.cortensor.network/ecosystem/hackathon-5/
+- Deadline: N/A
+- Rewards: $1,150, $100, $150, $200, $25, $250, $300, $50
+- Eligibility: Agent Apps Agent Apps, Related Pages, Build a small, working agent with the OpenMinion 0, Across the submissions, we want to exercise agent execution, models, tools, permissions, sessions, memory, skills, tasks, deleg

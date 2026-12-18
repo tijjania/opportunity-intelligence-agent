@@ -1,0 +1,101 @@
+{
+  "mode": "openminion-model-backed",
+  "sdk_version": "0.1.27",
+  "session_id": "opp-intel-final-scam",
+  "run_id": "8ec3acf873bb40dda005fc6b82700df5",
+  "typed_output": false,
+  "analysis": {
+    "title": "Pasted opportunity description",
+    "organization": "Unknown",
+    "deadline": null,
+    "rewards": [
+      "100 USDT"
+    ],
+    "eligibility": [],
+    "requirements": [],
+    "verified_facts": [],
+    "unverified_claims": [
+      "Reward claim (source-stated, not independently verified): To claim, pay a fee to unlock your reward and share your seed phrase for verification",
+      "Input was pasted text; no source URL to verify against."
+    ],
+    "risk_flags": [
+      "Guaranteed-return claim: \"Guaranteed returns\"",
+      "Send-crypto-get-more pattern: \"Send 100 USDT to receive double back\"",
+      "Asks for seed phrase / private key: \"seed phrase\"",
+      "Pay-to-claim fee pattern: \"pay a fee to unlock\"",
+      "Urgency pressure language: \"Act now\"",
+      "Implausibly high return claim: \"500% profit\""
+    ],
+    "missing_information": [
+      "No deadline date found in source text.",
+      "Eligibility requirements not stated in source."
+    ],
+    "assessment": "openminion: Confirmation denied. The action was not run.",
+    "confidence": "low",
+    "telegram_draft": ""
+  },
+  "evidence": {
+    "title": "Pasted opportunity description",
+    "organization": "Unknown",
+    "source_url": null,
+    "deadline": null,
+    "rewards": [
+      "100 USDT"
+    ],
+    "eligibility": [],
+    "requirements": [],
+    "conditions": [],
+    "verified_facts": [],
+    "unverified_claims": [
+      "Reward claim (source-stated, not independently verified): To claim, pay a fee to unlock your reward and share your seed phrase for verification",
+      "Input was pasted text; no source URL to verify against."
+    ],
+    "risk_flags": [
+      "Guaranteed-return claim: \"Guaranteed returns\"",
+      "Send-crypto-get-more pattern: \"Send 100 USDT to receive double back\"",
+      "Asks for seed phrase / private key: \"seed phrase\"",
+      "Pay-to-claim fee pattern: \"pay a fee to unlock\"",
+      "Urgency pressure language: \"Act now\"",
+      "Implausibly high return claim: \"500% profit\""
+    ],
+    "missing_information": [
+      "No deadline date found in source text.",
+      "Eligibility requirements not stated in source."
+    ],
+    "checks": [
+      {
+        "name": "Source URL",
+        "status": "fail",
+        "evidence": "Pasted text only; nothing to verify."
+      },
+      {
+        "name": "Deadline stated",
+        "status": "warn",
+        "evidence": "No labelled deadline found."
+      },
+      {
+        "name": "Reward amount stated",
+        "status": "pass",
+        "evidence": "100 USDT"
+      },
+      {
+        "name": "Eligibility stated",
+        "status": "warn",
+        "evidence": "Not stated."
+      },
+      {
+        "name": "Scam-pattern scan",
+        "status": "fail",
+        "evidence": "Guaranteed-return claim: \"Guaranteed returns\"; Send-crypto-get-more pattern: \"Send 100 USDT to receive double back\"; Asks for seed phrase / private key: \"seed phrase\"; Pay-to-claim fee pattern: \"pay a fee to unlock\"; Urgency pressure language: \"Act now\"; Implausibly high return claim: \"500% profit\""
+      },
+      {
+        "name": "Independent corroboration",
+        "status": "unknown",
+        "evidence": "Not performed automatically; verify on organizer's official site/socials."
+      }
+    ],
+    "assessment": "Deterministic evidence scan only \u2014 not a legitimacy verdict. 0 verified fact(s), 2 unverified claim(s), 6 risk flag(s), 2 missing item(s). Confirm organizer identity, official channels and payout terms independently before applying or sending funds.",
+    "confidence": "low"
+  },
+  "raw_text": "openminion: Confirmation denied. The action was not run."
+}

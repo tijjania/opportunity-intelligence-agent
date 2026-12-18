@@ -1,0 +1,5 @@
+Example Builders Grant — Applications open. Submit by December 18, 2026.
+Prize pool: $1,150 USD paid in tokens. First place $500, second $300.
+Eligibility: open to developers aged 18 or older; teams of 2-5 members.
+Requirements: public source repository, README with setup instructions,
+a 1-5 minute demo video, and a building-blocks report.

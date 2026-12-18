@@ -1,0 +1,25 @@
+title: Pasted opportunity description
+organization: Unknown
+deadline: None
+rewards: ['100 USDT']
+confidence: low
+
+verified_facts:
+
+unverified_claims:
+  - Reward claim (source-stated, not independently verified): To claim, pay a fee to unlock your reward and share your seed phrase for verification
+  - Input was pasted text; no source URL to verify against.
+
+risk_flags:
+  - Guaranteed-return claim: "Guaranteed returns"
+  - Send-crypto-get-more pattern: "Send 100 USDT to receive double back"
+  - Asks for seed phrase / private key: "seed phrase"
+  - Pay-to-claim fee pattern: "pay a fee to unlock"
+  - Urgency pressure language: "Act now"
+  - Implausibly high return claim: "500% profit"
+
+missing_information:
+  - No deadline date found in source text.
+  - Eligibility requirements not stated in source.
+
+telegram_draft: 

@@ -1,0 +1,18 @@
+$ opp-intel --diagnostics
+openminion SDK: 0.1.27
+provider keys present (names only): none
+
+$ ollama list
+opp-qwen:latest   986 MB   (qwen2.5:1.5b, num_ctx 8192, num_predict 800)
+llama3.2:3b       2.0 GB   (also tested; full turn timed out at 900s)
+
+$ openminion setup --list-providers   (excerpt)
+ollama: Ollama
+  Credential: not required
+  Endpoint: http://127.0.0.1:11434
+  Recommended models: llama3.1
+
+$ openminion doctor --check-turn
+[OK] config.exists / storage.ready / provider.supported (ollama)
+[OK] agent.turn_smoke: Agent turn smoke test succeeded   (2m58s, local CPU)
+[WARN] identity.bundle missing; security.validate critical=0 warn=1

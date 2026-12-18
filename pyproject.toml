@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "opportunity-intelligence-agent"
+version = "0.1.0"
+description = "Opportunity Intelligence Agent — Powered by OpenMinion (Cortensor Hackathon #5)"
+requires-python = ">=3.11"
+dependencies = ["openminion==0.1.27", "pydantic>=2"]
+license = "MIT"
+[project.scripts]
+opp-intel = "opp_intel.cli:main"
+[tool.setuptools.packages.find]
+where = ["src"]

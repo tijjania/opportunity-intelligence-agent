@@ -1,0 +1,14 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+output/
+.openminion/
+.openminion-home/
+*.egg-info/
+demo/voices/
+demo/build/
+demo/*.mp4
+demo/evidence/ollama-serve.log
+!examples/output/
+!examples/output/*.json

@@ -1,0 +1,20 @@
+title: Pasted opportunity description
+organization: Unknown
+deadline: December 18, 2026
+rewards: ['$1,150', '$300', '$500']
+confidence: medium
+
+verified_facts:
+  - Deadline stated in source: Submit by December 18, 2026
+
+unverified_claims:
+  - Reward claim (source-stated, not independently verified): Example Builders Grant — Applications open
+  - Reward claim (source-stated, not independently verified): Prize pool: $1,150 USD paid in tokens
+  - Input was pasted text; no source URL to verify against.
+
+risk_flags:
+  - (none)
+
+missing_information:
+
+telegram_draft: 
